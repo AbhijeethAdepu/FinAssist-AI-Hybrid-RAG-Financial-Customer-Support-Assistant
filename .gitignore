@@ -25,3 +25,20 @@ frontend/dist/
 
 # Logs
 *.log
+
+# Generated RAG data and local vector database
+backend/data/processed/
+backend/data/embedding_ready/
+backend/data/qdrant_storage/
+
+# Keep raw documents local unless redistribution is permitted
+backend/data/raw/*.pdf
+
+# Model and evaluation caches
+.cache/
+models/
+*.model
+*.bin
+
+# Python bytecode
+**/__pycache__/

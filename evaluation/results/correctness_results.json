@@ -1,0 +1,495 @@
+{
+  "evaluation_timestamp": "2026-12-27T20:21:52.074732+00:00",
+  "evaluation_method": {
+    "semantic_similarity": "BGE-Small cosine similarity",
+    "numeric_fact_coverage": "Unit-aware deterministic extraction of currency, percentages, settlement periods and durations",
+    "expected_chunk_retrieval": "Exact chunk ID comparison against selected sources",
+    "expected_chunk_citation": "Exact chunk ID comparison against sources cited by the generated answer"
+  },
+  "metrics": {
+    "total_questions": 24,
+    "answerable_questions": 18,
+    "unanswerable_questions": 6,
+    "mean_semantic_similarity": 0.9256,
+    "mean_numeric_fact_coverage": 0.9808,
+    "numeric_cases_evaluated": 13,
+    "expected_chunk_retrieval_percent": 88.89,
+    "expected_chunk_citation_percent": 83.33,
+    "expected_document_coverage_percent": 100,
+    "citation_validity_percent": 100,
+    "abstention_accuracy_percent": 100
+  },
+  "results": [
+    {
+      "id": "sample_1_Q001",
+      "question": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+      "expected_answer": "Under Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective\nrate of 8.00% p.a. on a 1 to 2-year FD.",
+      "generated_answer": "For a 1-year Fixed Deposit, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective rate of 8.00% p.a. [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9026,
+      "expected_numeric_facts": [
+        "0.5%",
+        "1 to 2 year",
+        "7.5%",
+        "8%"
+      ],
+      "generated_numeric_facts": [
+        "0.5%",
+        "1 year",
+        "7.5%",
+        "8%"
+      ],
+      "matched_numeric_facts": [
+        "0.5%",
+        "7.5%",
+        "8%"
+      ],
+      "missing_numeric_facts": [
+        "1 to 2 year"
+      ],
+      "additional_numeric_facts": [
+        "1 year"
+      ],
+      "numeric_fact_coverage": 0.75,
+      "expected_chunk_id": "1936ed66-2378-59c5-a554-1e7bb2f7f8b3",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_1_Q002",
+      "question": "What penalty is charged if I break my Fixed Deposit before maturity?",
+      "expected_answer": "Under Section 2, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran. If closed within 7\ndays, zero interest is paid.",
+      "generated_answer": "If you break your Fixed Deposit before maturity, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran [S1]. Additionally, if the deposit is closed within 7 days, zero interest is paid [S1].",
+      "semantic_similarity": 0.8932,
+      "expected_numeric_facts": [
+        "1%",
+        "7 day"
+      ],
+      "generated_numeric_facts": [
+        "1%",
+        "7 day"
+      ],
+      "matched_numeric_facts": [
+        "1%",
+        "7 day"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "fc22efa8-2a60-5a21-938d-51df0147e7b5",
+      "expected_chunk_retrieved": false,
+      "expected_chunk_cited": false,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_1_Q003",
+      "question": "How can I avoid TDS deduction on my fixed deposit interest earnings?",
+      "expected_answer": "Under Section 3, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior\ncitizens) digitally in the FinBase App to prevent TDS.",
+      "generated_answer": "To avoid TDS deduction on your fixed deposit interest earnings, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior citizens) digitally in the FinBase App [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9442,
+      "expected_numeric_facts": [],
+      "generated_numeric_facts": [],
+      "matched_numeric_facts": [],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": null,
+      "expected_chunk_id": "b8af75aa-340a-57e2-9a41-fa394630b919",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_2_Q001",
+      "question": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+      "expected_answer": "1)\nUnder Section 2, failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines.",
+      "generated_answer": "If your UPI transaction failed but money was deducted, the failed debit is automatically credited back within T+2 business days under RBI and NPCI guidelines [S1, S2, S3, S4, S5]. The dispute turnaround time is 48 business hours [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.8424,
+      "expected_numeric_facts": [
+        "t+2 business days"
+      ],
+      "generated_numeric_facts": [
+        "t+2 business days"
+      ],
+      "matched_numeric_facts": [
+        "t+2 business days"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "494fc8db-ebfd-5616-acc2-8031443cb85b",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_2_Q002",
+      "question": "What compensation is payable if my failed transaction refund is delayed?",
+      "expected_answer": "Under Section 2, if the auto-reversal exceeds T+2 business days, FinBase compensates you ₹100 per calendar day of delay directly into\nyour account.",
+      "generated_answer": "If the auto-reversal of a failed transaction refund exceeds T+2 business days, FinBase compensates you ₹100 per calendar day of delay directly into your account [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9594,
+      "expected_numeric_facts": [
+        "t+2 business days",
+        "₹100"
+      ],
+      "generated_numeric_facts": [
+        "t+2 business days",
+        "₹100"
+      ],
+      "matched_numeric_facts": [
+        "t+2 business days",
+        "₹100"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "210ab4cb-a129-541d-b1df-0de110d77acc",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_2_Q003",
+      "question": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+      "expected_answer": "Under Section 1, there is a security cooling period restricting outward UPI payments to a maximum of ₹5,000 for the first 24 hours after a\nPIN reset.",
+      "generated_answer": "During the first 24 hours after resetting your PIN, there is a security cooling period that restricts outward UPI payments to a maximum of ₹5,000 [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9541,
+      "expected_numeric_facts": [
+        "24 hour",
+        "₹5000"
+      ],
+      "generated_numeric_facts": [
+        "24 hour",
+        "₹5000"
+      ],
+      "matched_numeric_facts": [
+        "24 hour",
+        "₹5000"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "64560534-4de1-57f4-a79e-089331750632",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_3_Q001",
+      "question": "What is the foreign currency markup on the FinBase Luxe card?",
+      "expected_answer": "Under Section 1.2, the foreign currency markup fee on the FinBase Luxe Credit Card is 1.50% on all international transactions.",
+      "generated_answer": "The foreign currency markup fee on the FinBase Luxe Credit Card is 1.50% on all international transactions [S1].",
+      "semantic_similarity": 0.9824,
+      "expected_numeric_facts": [
+        "1.5%"
+      ],
+      "generated_numeric_facts": [
+        "1.5%"
+      ],
+      "matched_numeric_facts": [
+        "1.5%"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "3db8c729-b062-56dc-b485-e58b1cc645e6",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_3_Q002",
+      "question": "What is the annual fee for the FinBase Luxe card and how can I get it waived?",
+      "expected_answer": "The annual fee is ₹999 + 18% GST. As per Section 1.2, it is 100% waived if your total annual spends exceed ₹1,20,000 in the previous\ncalendar year.",
+      "generated_answer": "The annual fee for the FinBase Luxe card is ₹999 + 18% GST [S1, S2, S3, S4, S5]. \n\nThe annual fee is 100% waived if your total annual spends exceed ₹1,20,000 in the previous calendar year [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.8486,
+      "expected_numeric_facts": [
+        "100%",
+        "18%",
+        "₹120000",
+        "₹999"
+      ],
+      "generated_numeric_facts": [
+        "100%",
+        "18%",
+        "₹120000",
+        "₹999"
+      ],
+      "matched_numeric_facts": [
+        "100%",
+        "18%",
+        "₹120000",
+        "₹999"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "76cf2a6c-a881-5118-81bd-b255d7bc884e",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_3_Q003",
+      "question": "Does the FinBase Neo card have any annual or joining fees?",
+      "expected_answer": "No. Under Section 1.1, the FinBase Neo Credit Card is 100% Lifetime Free with zero joining and zero renewal fees.",
+      "generated_answer": "No, the FinBase Neo Credit Card does not have any annual or joining fees; it is 100% Lifetime Free with zero joining and zero renewal fees [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9475,
+      "expected_numeric_facts": [
+        "100%"
+      ],
+      "generated_numeric_facts": [
+        "100%"
+      ],
+      "matched_numeric_facts": [
+        "100%"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "ff204731-082a-5e8c-a69f-95744ebeff40",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_4_Q001",
+      "question": "What is the minimum balance required for a FinBase Digital Savings Account?",
+      "expected_answer": "Under Section 1, the account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for\nmaintaining a zero balance.",
+      "generated_answer": "The FinBase Digital Savings Account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for maintaining a zero balance [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.8416,
+      "expected_numeric_facts": [],
+      "generated_numeric_facts": [],
+      "matched_numeric_facts": [],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": null,
+      "expected_chunk_id": "6849cd8d-51de-50a6-9c1e-877defe3e4f6",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_4_Q002",
+      "question": "What interest rate do I get if my account balance is ₹5,00,000?",
+      "expected_answer": "Under Section 2, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on daily\nclosing balance.",
+      "generated_answer": "If your account balance is ₹5,00,000, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on the daily closing balance [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9403,
+      "expected_numeric_facts": [
+        "3.5%",
+        "6%",
+        "₹100000",
+        "₹400000"
+      ],
+      "generated_numeric_facts": [
+        "3.5%",
+        "6%",
+        "₹100000",
+        "₹400000",
+        "₹500000"
+      ],
+      "matched_numeric_facts": [
+        "3.5%",
+        "6%",
+        "₹100000",
+        "₹400000"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [
+        "₹500000"
+      ],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "65db9e2c-1e63-5189-8fe1-10ee100815d8",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_4_Q003",
+      "question": "What is the maximum interest rate offered on savings accounts?",
+      "expected_answer": "Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs.",
+      "generated_answer": "Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9868,
+      "expected_numeric_facts": [
+        "7%",
+        "₹10",
+        "₹1000000"
+      ],
+      "generated_numeric_facts": [
+        "7%",
+        "₹10",
+        "₹1000000"
+      ],
+      "matched_numeric_facts": [
+        "7%",
+        "₹10",
+        "₹1000000"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "8efbce0b-0f9e-58a0-b20c-beb75c931c57",
+      "expected_chunk_retrieved": false,
+      "expected_chunk_cited": false,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_5_Q001",
+      "question": "What is the foreclosure charge if I close my personal loan in 18 months?",
+      "expected_answer": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST.",
+      "generated_answer": "According to FinBase Personal Loan Policy Section 4.2, if you close your personal loan prior to completing 24 months (such as in 18 months), the applicable foreclosure charge is 3% of the outstanding principal balance plus 18% GST [S1].",
+      "semantic_similarity": 0.964,
+      "expected_numeric_facts": [
+        "18%",
+        "24 month",
+        "3%"
+      ],
+      "generated_numeric_facts": [
+        "18 month",
+        "18%",
+        "24 month",
+        "3%"
+      ],
+      "matched_numeric_facts": [
+        "18%",
+        "24 month",
+        "3%"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [
+        "18 month"
+      ],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "e14c22fb-7f34-55bb-a3e5-eebc992140eb",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_5_Q002",
+      "question": "What is the foreclosure charge if I close my personal loan after 26 months?",
+      "expected_answer": "As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding\nprincipal plus 18% GST.",
+      "generated_answer": "If a personal loan is foreclosed after completing 24 months (such as after 26 months), the applicable charge is 1.5% of the outstanding principal plus 18% GST [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.9643,
+      "expected_numeric_facts": [
+        "1.5%",
+        "18%",
+        "24 month"
+      ],
+      "generated_numeric_facts": [
+        "1.5%",
+        "18%",
+        "24 month",
+        "26 month"
+      ],
+      "matched_numeric_facts": [
+        "1.5%",
+        "18%",
+        "24 month"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [
+        "26 month"
+      ],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "7f0959ef-caf3-5c82-99ea-5f1b764be9b9",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_5_Q003",
+      "question": "Can I close my personal loan within 3 months of getting it?",
+      "expected_answer": "No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of\nloan disbursal.",
+      "generated_answer": "No, you cannot close your personal loan within 3 months of getting it [S1]. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of loan disbursal [S1].",
+      "semantic_similarity": 0.9277,
+      "expected_numeric_facts": [
+        "6 month"
+      ],
+      "generated_numeric_facts": [
+        "3 month",
+        "6 month"
+      ],
+      "matched_numeric_facts": [
+        "6 month"
+      ],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [
+        "3 month"
+      ],
+      "numeric_fact_coverage": 1.0,
+      "expected_chunk_id": "1fee3296-c922-5e21-9ce4-5d7560dfae28",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_6_Q001",
+      "question": "What documents are required to complete Video KYC verification?",
+      "expected_answer": "Under Section 3, you need your original physical PAN card, a blank white sheet of paper, and a blue/black pen for live signature capture, with\nGPS enabled in India.",
+      "generated_answer": "To complete Video KYC verification, you need the following items:\n\n* Your original physical PAN card [S1, S2, S3, S4, S5]\n* A blank white sheet of paper [S1, S2, S3, S4, S5]\n* A blue or black pen for live signature capture [S1, S2, S3, S4, S5]\n\nAdditionally, GPS must be enabled in India [S1, S2, S3, S4, S5].",
+      "semantic_similarity": 0.8228,
+      "expected_numeric_facts": [],
+      "generated_numeric_facts": [],
+      "matched_numeric_facts": [],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": null,
+      "expected_chunk_id": "bfd247ae-9b39-51cc-9b0d-c19013c5e896",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_6_Q002",
+      "question": "What are the operating hours for Video KYC agents?",
+      "expected_answer": "Under Section 3, Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays).",
+      "generated_answer": "Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays) [S1].",
+      "semantic_similarity": 0.9554,
+      "expected_numeric_facts": [],
+      "generated_numeric_facts": [],
+      "matched_numeric_facts": [],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": null,
+      "expected_chunk_id": "53ec99fa-ac17-512a-9c4b-2fe6baa323b8",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": false,
+      "expected_document_found": true,
+      "citation_valid": true
+    },
+    {
+      "id": "sample_6_Q003",
+      "question": "When does an account become dormant due to inactivity?",
+      "expected_answer": "Under Section 4, an account becomes Inactive after 12 continuous months of no customer transactions, and becomes Dormant after 24\ncontinuous months.",
+      "generated_answer": "Under Section 4, an account becomes inactive after 12 continuous months of no customer transactions, and it becomes dormant after 24 continuous months [S1], [S2], [S3], [S4], [S5].",
+      "semantic_similarity": 0.9829,
+      "expected_numeric_facts": [],
+      "generated_numeric_facts": [],
+      "matched_numeric_facts": [],
+      "missing_numeric_facts": [],
+      "additional_numeric_facts": [],
+      "numeric_fact_coverage": null,
+      "expected_chunk_id": "bb4ff11e-1ef7-584f-905e-93ac5b49a7f4",
+      "expected_chunk_retrieved": true,
+      "expected_chunk_cited": true,
+      "expected_document_found": true,
+      "citation_valid": true
+    }
+  ]
+}

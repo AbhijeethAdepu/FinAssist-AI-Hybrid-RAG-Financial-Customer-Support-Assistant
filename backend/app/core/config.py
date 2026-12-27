@@ -30,6 +30,11 @@ class Settings(BaseSettings):
     sparse_top_k: int = 10
     rerank_top_k: int = 5
 
+    cors_origins: list[str] = [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ]
+
     model_config = SettingsConfigDict(
         env_file=BACKEND_DIR / ".env",
         env_file_encoding="utf-8",

@@ -1,0 +1,1731 @@
+{
+  "evaluation_timestamp": "2026-12-27T20:01:56.926976+00:00",
+  "metrics": {
+    "total_dataset_questions": 24,
+    "successful_questions": 24,
+    "failed_questions": 0,
+    "completion_percent": 100.0,
+    "answerable_questions_evaluated": 18,
+    "unanswerable_questions_evaluated": 6,
+    "abstention_accuracy_percent": 100.0,
+    "citation_validity_percent": 100.0,
+    "expected_document_coverage_percent": 100.0,
+    "average_latency_seconds": 1.639,
+    "total_latency_seconds": 39.328,
+    "failed_question_ids": []
+  },
+  "results": [
+    {
+      "id": "sample_1_Q001",
+      "question": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_1.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "For a 1-year Fixed Deposit, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective rate of 8.00% p.a. [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_1.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "037530f3-4bf6-5be2-9dbe-6747a2f10a9b"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_1.pdf",
+          "page_start": 11,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "90322c06-fca8-5810-9dcf-eccbb07e63a3"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_1.pdf",
+          "page_start": 20,
+          "page_end": 20,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "62936e25-b547-5f63-83be-414091202bd8"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_1.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "2c7ad57b-3f78-5514-8128-db8e9bcf07e5"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_1.pdf",
+          "page_start": 8,
+          "page_end": 8,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "1936ed66-2378-59c5-a554-1e7bb2f7f8b3"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 3.613,
+      "error": null
+    },
+    {
+      "id": "sample_1_Q002",
+      "question": "What penalty is charged if I break my Fixed Deposit before maturity?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_1.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "If you break your Fixed Deposit before maturity, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran [S1]. Additionally, if the deposit is closed within 7 days, zero interest is paid [S1].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_1.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "c99bbe31-3aab-5833-87c0-f538bc33f5a6"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_1.pdf",
+          "page_start": 15,
+          "page_end": 15,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "fdec24c1-90b7-5407-aabf-51afcdf04648"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_1.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "cf5cbb32-5112-58e5-97b5-02727d1372b8"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_1.pdf",
+          "page_start": 17,
+          "page_end": 17,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "3b6b58b5-6a61-58c0-930e-5d69da5875a2"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_1.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "9502f108-7c10-568e-b6f4-f551e13ff869"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 4.293,
+      "error": null
+    },
+    {
+      "id": "sample_1_Q003",
+      "question": "How can I avoid TDS deduction on my fixed deposit interest earnings?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_1.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "To avoid TDS deduction on your fixed deposit interest earnings, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior citizens) digitally in the FinBase App [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_1.pdf",
+          "page_start": 15,
+          "page_end": 15,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "44b5e9a0-ae96-53b7-8c31-fdddf417a0e6"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_1.pdf",
+          "page_start": 18,
+          "page_end": 19,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "cc7eccfb-9344-533c-a45d-97cf9eea52fc"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_1.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "f55bb776-9c53-5ab3-8348-8c68ed8b6d2f"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_1.pdf",
+          "page_start": 8,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "b8af75aa-340a-57e2-9a41-fa394630b919"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_1.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "a9dffc7d-0f54-57ca-828f-8ba3eba1389a"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 1.437,
+      "error": null
+    },
+    {
+      "id": "sample_2_Q001",
+      "question": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_2.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "If your UPI transaction failed but money was deducted, the failed debit is automatically credited back within T+2 business days under RBI and NPCI guidelines [S1, S2, S3, S4, S5]. The dispute turnaround time is 48 business hours [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_2.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "7bd446df-5edf-554b-ab6e-127fc1ef2fcb"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_2.pdf",
+          "page_start": 14,
+          "page_end": 14,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "ae62d690-eb18-5dff-a27a-f0ed420faeb0"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_2.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "494fc8db-ebfd-5616-acc2-8031443cb85b"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_2.pdf",
+          "page_start": 17,
+          "page_end": 17,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "dcfc5286-caf6-5ddd-9f38-67c362c06efc"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_2.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "a31546ee-92dc-5fe3-8ac9-b8ef59ee4482"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 2.537,
+      "error": null
+    },
+    {
+      "id": "sample_2_Q002",
+      "question": "What compensation is payable if my failed transaction refund is delayed?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_2.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "If the auto-reversal of a failed transaction refund exceeds T+2 business days, FinBase compensates you ₹100 per calendar day of delay directly into your account [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_2.pdf",
+          "page_start": 17,
+          "page_end": 17,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "9e33228e-3f3e-521b-b659-0b6732f00f2b"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_2.pdf",
+          "page_start": 19,
+          "page_end": 19,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "728b45fd-dbfd-54a5-ac50-77e3133ecc7d"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_2.pdf",
+          "page_start": 14,
+          "page_end": 14,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "23e56336-9e24-586d-a7e1-8db435b23eb3"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_2.pdf",
+          "page_start": 24,
+          "page_end": 24,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "7b003721-a8d0-57a5-bf32-00627ab783e4"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_2.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "210ab4cb-a129-541d-b1df-0de110d77acc"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 1.965,
+      "error": null
+    },
+    {
+      "id": "sample_2_Q003",
+      "question": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_2.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "During the first 24 hours after resetting your PIN, there is a security cooling period that restricts outward UPI payments to a maximum of ₹5,000 [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_2.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "2e4bc052-a370-5c1c-abf8-73defd47efa4"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_2.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "88936ad3-9713-50eb-9a68-8bfb86653979"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_2.pdf",
+          "page_start": 19,
+          "page_end": 19,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "06aa1e40-9654-56d2-9b55-8e803ff9d30f"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_2.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "64560534-4de1-57f4-a79e-089331750632"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_2.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-SOP-PAY-2026-V4",
+          "chunk_id": "9484d660-7c2e-5d1a-99b8-ed92c6b6dd41"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 0.918,
+      "error": null
+    },
+    {
+      "id": "sample_3_Q001",
+      "question": "What is the foreign currency markup on the FinBase Luxe card?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_3.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "The foreign currency markup fee on the FinBase Luxe Credit Card is 1.50% on all international transactions [S1].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_3.pdf",
+          "page_start": 9,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "3db8c729-b062-56dc-b485-e58b1cc645e6"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_3.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "91a61fea-107e-5f60-9950-6d71f8d5c171"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_3.pdf",
+          "page_start": 25,
+          "page_end": 25,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "c7b57055-1343-5685-8bee-ee1fd6974681"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_3.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "5fe96231-5124-541d-b37d-6b3b19b5203a"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_3.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "034117b1-3bb0-562c-b205-b36aea324919"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 1.128,
+      "error": null
+    },
+    {
+      "id": "sample_3_Q002",
+      "question": "What is the annual fee for the FinBase Luxe card and how can I get it waived?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_3.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "The annual fee for the FinBase Luxe card is ₹999 + 18% GST [S1, S2, S3, S4, S5]. \n\nThe annual fee is 100% waived if your total annual spends exceed ₹1,20,000 in the previous calendar year [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_3.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "3e4e5dc8-11db-505b-8f60-f26074600e8a"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_3.pdf",
+          "page_start": 16,
+          "page_end": 17,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "b2161242-6c97-5f29-95b7-f9947bcee259"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_3.pdf",
+          "page_start": 15,
+          "page_end": 15,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "87ebc304-8d6e-5e61-90fd-6bd1f9c4411f"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_3.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "4ed7c4a3-8cd6-53d1-9c94-3131597d7660"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_3.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "76cf2a6c-a881-5118-81bd-b255d7bc884e"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 0.92,
+      "error": null
+    },
+    {
+      "id": "sample_3_Q003",
+      "question": "Does the FinBase Neo card have any annual or joining fees?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_3.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "No, the FinBase Neo Credit Card does not have any annual or joining fees; it is 100% Lifetime Free with zero joining and zero renewal fees [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_3.pdf",
+          "page_start": 15,
+          "page_end": 15,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "00833b63-3b4b-5cb2-9dfb-9ff245575e0d"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_3.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "44965901-1866-5b94-a0f8-502ece16778f"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_3.pdf",
+          "page_start": 17,
+          "page_end": 17,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "a120e9d7-7f53-5bea-b131-f332459e3134"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_3.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "ff204731-082a-5e8c-a69f-95744ebeff40"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_3.pdf",
+          "page_start": 11,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-CC-2026-V5",
+          "chunk_id": "126b491b-8d18-5a33-99e5-60a6457b334a"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 0.924,
+      "error": null
+    },
+    {
+      "id": "sample_4_Q001",
+      "question": "What is the minimum balance required for a FinBase Digital Savings Account?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_4.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "The FinBase Digital Savings Account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for maintaining a zero balance [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_4.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "6849cd8d-51de-50a6-9c1e-877defe3e4f6"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_4.pdf",
+          "page_start": 15,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "2ba05257-f94d-56eb-98e7-8a8c9e7313d8"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_4.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "c81ecc58-ba58-5718-8894-022739634635"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_4.pdf",
+          "page_start": 14,
+          "page_end": 14,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "fa7af689-1268-5f40-97c8-fc7be0cfb591"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_4.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "75b17569-7c47-5589-9a62-f4439159ba5c"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 1.019,
+      "error": null
+    },
+    {
+      "id": "sample_4_Q002",
+      "question": "What interest rate do I get if my account balance is ₹5,00,000?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_4.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "If your account balance is ₹5,00,000, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on the daily closing balance [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_4.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "44d4fdb9-2d7e-5de3-babc-d1438927cf41"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_4.pdf",
+          "page_start": 14,
+          "page_end": 14,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "419566f8-ec4c-5f30-9749-ed5985e1dbc2"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_4.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "218db50c-9b3e-5e8c-a1b6-1bdd10e3a80f"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_4.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "b8e914d6-8ccb-5cc7-9ab8-8036810b4b43"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_4.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "65db9e2c-1e63-5189-8fe1-10ee100815d8"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 0.921,
+      "error": null
+    },
+    {
+      "id": "sample_4_Q003",
+      "question": "What is the maximum interest rate offered on savings accounts?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_4.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_4.pdf",
+          "page_start": 12,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "108b1b24-8bcf-5efd-a6dd-85898e132558"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_4.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "a75ab06f-fc78-5fcf-910b-2c864f17320b"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_4.pdf",
+          "page_start": 19,
+          "page_end": 19,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "9c886a6b-c35f-5526-82c2-08bb4ea6b1a9"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_4.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "860ea337-ee66-55a4-903e-93116e61782b"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_4.pdf",
+          "page_start": 17,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "2425bdda-6ce5-5a66-af32-ccc0a9f2de97"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 1.126,
+      "error": null
+    },
+    {
+      "id": "sample_5_Q001",
+      "question": "What is the foreclosure charge if I close my personal loan in 18 months?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_5.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "According to FinBase Personal Loan Policy Section 4.2, if you close your personal loan prior to completing 24 months (such as in 18 months), the applicable foreclosure charge is 3% of the outstanding principal balance plus 18% GST [S1].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_5.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "e14c22fb-7f34-55bb-a3e5-eebc992140eb"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_5.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "4a55e73c-e552-59b9-81f0-337a8ee3a8f2"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_5.pdf",
+          "page_start": 14,
+          "page_end": 14,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "080fec1f-4ad4-56eb-b741-b57530491b0f"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_5.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "d5fd017a-ad62-53d1-9307-68b20273914b"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_5.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "7a00d430-9895-587b-a90a-ff3e7a433a5b"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 0.982,
+      "error": null
+    },
+    {
+      "id": "sample_5_Q002",
+      "question": "What is the foreclosure charge if I close my personal loan after 26 months?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_5.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "If a personal loan is foreclosed after completing 24 months (such as after 26 months), the applicable charge is 1.5% of the outstanding principal plus 18% GST [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_5.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "9a32f3b2-58d2-5455-8c78-90be749aaebe"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_5.pdf",
+          "page_start": 19,
+          "page_end": 19,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "6c0b0090-c735-554c-91d8-f2c499bcf35d"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_5.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "ba855b1c-bc0d-5969-aacc-dc92ae698b45"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_5.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "7f0959ef-caf3-5c82-99ea-5f1b764be9b9"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_5.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "074b4567-78a4-55fc-98bb-c24390d2250e"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 0.658,
+      "error": null
+    },
+    {
+      "id": "sample_5_Q003",
+      "question": "Can I close my personal loan within 3 months of getting it?",
+      "should_abstain": false,
+      "actual_abstention": false,
+      "abstention_correct": true,
+      "expected_document": "sample_5.pdf",
+      "expected_document_found": true,
+      "citation_valid": true,
+      "answer": "No, you cannot close your personal loan within 3 months of getting it [S1]. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of loan disbursal [S1].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_5.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "1fee3296-c922-5e21-9ce4-5d7560dfae28"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_5.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "44863162-4195-53c8-8cf3-378d0826e4b9"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_5.pdf",
+          "page_start": 23,
+          "page_end": 23,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "fb2bfe38-f751-55e8-a0d6-e598e380d160"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_5.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "c5b0ff76-2bbd-55ce-ac59-5b86a8f4a8de"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_5.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "7f9c000e-fe2b-5bab-8b02-9cddb971799f"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "latency_seconds": 0.777,
+      "error": null
+    },
+    {
+      "id": "sample_6_Q001",
+      "question": "What documents are required to complete Video KYC verification?",
+      "should_abstain": false,
+      "answer": "To complete Video KYC verification, you need the following items:\n\n* Your original physical PAN card [S1, S2, S3, S4, S5]\n* A blank white sheet of paper [S1, S2, S3, S4, S5]\n* A blue or black pen for live signature capture [S1, S2, S3, S4, S5]\n\nAdditionally, GPS must be enabled in India [S1, S2, S3, S4, S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_6.pdf",
+          "page_start": 8,
+          "page_end": 8,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "bfd247ae-9b39-51cc-9b0d-c19013c5e896"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_6.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "ad19509c-1067-5acb-9753-c2c1f5fdd957"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_6.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "286ed6ba-c45d-58c9-b071-78a86cee713e"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_6.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "990f98a6-5906-5a17-aebd-53e53a718cfc"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_6.pdf",
+          "page_start": 15,
+          "page_end": 15,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "f10bfdac-c471-5065-a8a3-a5cd6eacdad3"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "retrieval": {
+        "candidate_count": 10,
+        "selected_count": 5
+      },
+      "latency_seconds": 3.782,
+      "abstention_correct": true,
+      "expected_document_found": true,
+      "citation_valid": true,
+      "error": null
+    },
+    {
+      "id": "sample_6_Q002",
+      "question": "What are the operating hours for Video KYC agents?",
+      "should_abstain": false,
+      "answer": "Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays) [S1].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_6.pdf",
+          "page_start": 16,
+          "page_end": 17,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "9f113169-4f5a-55b2-8908-271621002ee6"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_6.pdf",
+          "page_start": 11,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "e013518d-f6ca-56ea-90f1-f086d8683167"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_6.pdf",
+          "page_start": 8,
+          "page_end": 8,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "53ec99fa-ac17-512a-9c4b-2fe6baa323b8"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_6.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "dc99794d-8aa3-5fa3-b30c-764f519122e4"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_6.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "18034d79-4001-5b19-b617-df0f66d76219"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "retrieval": {
+        "candidate_count": 10,
+        "selected_count": 5
+      },
+      "latency_seconds": 0.93,
+      "abstention_correct": true,
+      "expected_document_found": true,
+      "citation_valid": true,
+      "error": null
+    },
+    {
+      "id": "sample_6_Q003",
+      "question": "When does an account become dormant due to inactivity?",
+      "should_abstain": false,
+      "answer": "Under Section 4, an account becomes inactive after 12 continuous months of no customer transactions, and it becomes dormant after 24 continuous months [S1], [S2], [S3], [S4], [S5].",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_6.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "6de7053c-0931-5ea1-8619-05741ff5c587"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_6.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "f112622a-c23b-51d6-8023-65da731fc3f6"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_6.pdf",
+          "page_start": 15,
+          "page_end": 15,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "b437cee3-7321-5797-af81-e518a6ac588a"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_6.pdf",
+          "page_start": 8,
+          "page_end": 8,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "bb4ff11e-1ef7-584f-905e-93ac5b49a7f4"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_6.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "6b73b2bc-83b8-5830-bdb2-b01c377f3bf2"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": false
+      },
+      "retrieval": {
+        "candidate_count": 10,
+        "selected_count": 5
+      },
+      "latency_seconds": 0.988,
+      "abstention_correct": true,
+      "expected_document_found": true,
+      "citation_valid": true,
+      "error": null
+    },
+    {
+      "id": "unanswerable_01",
+      "question": "What is the current price of FinBase shares on the stock market?",
+      "should_abstain": true,
+      "actual_abstention": true,
+      "abstention_correct": true,
+      "expected_document": null,
+      "expected_document_found": null,
+      "citation_valid": true,
+      "answer": "I couldn't find sufficient information in the available FinBase documents to answer that question.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_1.pdf",
+          "page_start": 18,
+          "page_end": 18,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "29984891-2792-5655-bfec-07e9514c4108"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_1.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "17702ae7-5169-577d-89fa-47100ff1e377"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_1.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "25daa058-aea4-5bb4-8319-c3d7a8ad2f45"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_1.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "313a81a0-8b1d-5332-a847-d9f87fd897f7"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_1.pdf",
+          "page_start": 19,
+          "page_end": 19,
+          "content_type": "faq",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "090d1f94-d794-5c89-82f6-45e8eb53a70c"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": true
+      },
+      "latency_seconds": 1.71,
+      "error": null
+    },
+    {
+      "id": "unanswerable_02",
+      "question": "Can you tell me the personal account balance of a specific customer?",
+      "should_abstain": true,
+      "answer": "I couldn't find sufficient information in the available FinBase documents to answer that question.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_4.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "218db50c-9b3e-5e8c-a1b6-1bdd10e3a80f"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_5.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "c49f8995-6602-5c63-84e4-c2053dc626c6"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_4.pdf",
+          "page_start": 14,
+          "page_end": 14,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "419566f8-ec4c-5f30-9749-ed5985e1dbc2"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_5.pdf",
+          "page_start": 11,
+          "page_end": 11,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "f35b3f29-2cb4-5adb-8c2e-e55e60e6bebb"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_4.pdf",
+          "page_start": 17,
+          "page_end": 17,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "7bfb37af-c44c-54fc-837f-3f56a51cfe11"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": true
+      },
+      "retrieval": {
+        "candidate_count": 20,
+        "selected_count": 5
+      },
+      "latency_seconds": 2.105,
+      "abstention_correct": true,
+      "expected_document_found": null,
+      "citation_valid": null,
+      "error": null
+    },
+    {
+      "id": "unanswerable_03",
+      "question": "Which branch has the shortest queue right now?",
+      "should_abstain": true,
+      "answer": "I couldn't find sufficient information in the available FinBase documents to answer that question.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_5.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "policy",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "2fd2f00f-484f-525b-8bfa-ba294db813b1"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_6.pdf",
+          "page_start": 1,
+          "page_end": 1,
+          "content_type": "policy",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "65dbb15f-c433-5b8b-bbd7-f17196f354d6"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_4.pdf",
+          "page_start": 1,
+          "page_end": 1,
+          "content_type": "policy",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "b24e5c89-bc36-5378-876c-07eee13ddcf5"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_5.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "policy",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "cb55970b-5a6e-541d-ac8b-712ef1631616"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_6.pdf",
+          "page_start": 11,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "e013518d-f6ca-56ea-90f1-f086d8683167"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": true
+      },
+      "retrieval": {
+        "candidate_count": 20,
+        "selected_count": 5
+      },
+      "latency_seconds": 1.231,
+      "abstention_correct": true,
+      "expected_document_found": null,
+      "citation_valid": null,
+      "error": null
+    },
+    {
+      "id": "unanswerable_04",
+      "question": "What is the current RBI repo rate today?",
+      "should_abstain": true,
+      "answer": "I couldn't find sufficient information in the available FinBase documents to answer that question.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_5.pdf",
+          "page_start": 2,
+          "page_end": 2,
+          "content_type": "policy",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "e799f618-f6db-509f-a0c7-ad8f3c3064ae"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_1.pdf",
+          "page_start": 2,
+          "page_end": 2,
+          "content_type": "policy",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "9eabab97-b356-5f74-b6af-56153c88a5e7"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_4.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "content_type": "faq",
+          "document_code": "FB-POL-SAV-2026-V3",
+          "chunk_id": "44d4fdb9-2d7e-5de3-babc-d1438927cf41"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_5.pdf",
+          "page_start": 3,
+          "page_end": 3,
+          "content_type": "policy",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "6cb6545c-e209-5da2-8710-ea95d5035988"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_5.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "policy",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "cb55970b-5a6e-541d-ac8b-712ef1631616"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": true
+      },
+      "retrieval": {
+        "candidate_count": 20,
+        "selected_count": 5
+      },
+      "latency_seconds": 3.155,
+      "abstention_correct": true,
+      "expected_document_found": null,
+      "citation_valid": null,
+      "error": null
+    },
+    {
+      "id": "unanswerable_05",
+      "question": "Can you guarantee that my loan application will be approved?",
+      "should_abstain": true,
+      "answer": "I couldn't find sufficient information in the available FinBase documents to answer that question.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_5.pdf",
+          "page_start": 25,
+          "page_end": 25,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "21dd14b1-a25e-543c-90a9-2318dae0da76"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_5.pdf",
+          "page_start": 1,
+          "page_end": 2,
+          "content_type": "policy",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "b2c34e46-c032-5956-8849-b0fbd81b024c"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_5.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "d197f9cc-3a87-5ae0-bf24-f7aabb089fef"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_1.pdf",
+          "page_start": 8,
+          "page_end": 8,
+          "content_type": "policy",
+          "document_code": "FB-POL-FDW-2026-V3",
+          "chunk_id": "c373e735-e9d9-5268-8a69-5ff09436287a"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_5.pdf",
+          "page_start": 23,
+          "page_end": 23,
+          "content_type": "faq",
+          "document_code": "FB-POL-PL-2026-V4",
+          "chunk_id": "fb2bfe38-f751-55e8-a0d6-e598e380d160"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": true
+      },
+      "retrieval": {
+        "candidate_count": 20,
+        "selected_count": 5
+      },
+      "latency_seconds": 1.068,
+      "abstention_correct": true,
+      "expected_document_found": null,
+      "citation_valid": null,
+      "error": null
+    },
+    {
+      "id": "unanswerable_06",
+      "question": "What is the mobile number registered to another customer's account?",
+      "should_abstain": true,
+      "answer": "I couldn't find sufficient information in the available FinBase documents to answer that question.",
+      "sources": [
+        {
+          "citation_id": "S1",
+          "source": "sample_6.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "3ca7517e-e699-5d2b-888c-2375b69eebca"
+        },
+        {
+          "citation_id": "S2",
+          "source": "sample_6.pdf",
+          "page_start": 9,
+          "page_end": 9,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "d72982c5-e48c-5c5d-a83e-119e370eb09e"
+        },
+        {
+          "citation_id": "S3",
+          "source": "sample_6.pdf",
+          "page_start": 15,
+          "page_end": 15,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "16896158-72e7-51bb-851c-7d483b93dd7e"
+        },
+        {
+          "citation_id": "S4",
+          "source": "sample_6.pdf",
+          "page_start": 10,
+          "page_end": 10,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "9ed1673e-b5b5-5384-abdd-aac680bf9d9f"
+        },
+        {
+          "citation_id": "S5",
+          "source": "sample_6.pdf",
+          "page_start": 14,
+          "page_end": 14,
+          "content_type": "faq",
+          "document_code": "FB-POL-KYC-SEC-2026-V5",
+          "chunk_id": "08e8811a-1943-5c30-be14-4c8d365899aa"
+        }
+      ],
+      "grounding": {
+        "is_valid": true,
+        "cited_source_ids": [],
+        "invalid_source_ids": [],
+        "missing_citation": false,
+        "is_abstention": true
+      },
+      "retrieval": {
+        "candidate_count": 13,
+        "selected_count": 5
+      },
+      "latency_seconds": 1.141,
+      "abstention_correct": true,
+      "expected_document_found": null,
+      "citation_valid": null,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sample_1_Q001",
+    "question": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+    "should_abstain": false,
+    "expected_chunk_id": "1936ed66-2378-59c5-a554-1e7bb2f7f8b3",
+    "expected_document": "sample_1.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q001",
+    "expected_answer": "Under Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective\nrate of 8.00% p.a. on a 1 to 2-year FD."
+  },
+  {
+    "id": "sample_1_Q002",
+    "question": "What penalty is charged if I break my Fixed Deposit before maturity?",
+    "should_abstain": false,
+    "expected_chunk_id": "fc22efa8-2a60-5a21-938d-51df0147e7b5",
+    "expected_document": "sample_1.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q002",
+    "expected_answer": "Under Section 2, a penalty of 1.00% is deducted from the applicable interest rate for the period the deposit actually ran. If closed within 7\ndays, zero interest is paid."
+  },
+  {
+    "id": "sample_1_Q003",
+    "question": "How can I avoid TDS deduction on my fixed deposit interest earnings?",
+    "should_abstain": false,
+    "expected_chunk_id": "b8af75aa-340a-57e2-9a41-fa394630b919",
+    "expected_document": "sample_1.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q003",
+    "expected_answer": "Under Section 3, eligible customers whose annual total income is below the taxable threshold can submit Form 15G (or Form 15H for senior\ncitizens) digitally in the FinBase App to prevent TDS."
+  },
+  {
+    "id": "sample_2_Q001",
+    "question": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+    "should_abstain": false,
+    "expected_chunk_id": "494fc8db-ebfd-5616-acc2-8031443cb85b",
+    "expected_document": "sample_2.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q001",
+    "expected_answer": "1)\nUnder Section 2, failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines."
+  },
+  {
+    "id": "sample_2_Q002",
+    "question": "What compensation is payable if my failed transaction refund is delayed?",
+    "should_abstain": false,
+    "expected_chunk_id": "210ab4cb-a129-541d-b1df-0de110d77acc",
+    "expected_document": "sample_2.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q002",
+    "expected_answer": "Under Section 2, if the auto-reversal exceeds T+2 business days, FinBase compensates you ₹100 per calendar day of delay directly into\nyour account."
+  },
+  {
+    "id": "sample_2_Q003",
+    "question": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+    "should_abstain": false,
+    "expected_chunk_id": "64560534-4de1-57f4-a79e-089331750632",
+    "expected_document": "sample_2.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q003",
+    "expected_answer": "Under Section 1, there is a security cooling period restricting outward UPI payments to a maximum of ₹5,000 for the first 24 hours after a\nPIN reset."
+  },
+  {
+    "id": "sample_3_Q001",
+    "question": "What is the foreign currency markup on the FinBase Luxe card?",
+    "should_abstain": false,
+    "expected_chunk_id": "3db8c729-b062-56dc-b485-e58b1cc645e6",
+    "expected_document": "sample_3.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q001",
+    "expected_answer": "Under Section 1.2, the foreign currency markup fee on the FinBase Luxe Credit Card is 1.50% on all international transactions."
+  },
+  {
+    "id": "sample_3_Q002",
+    "question": "What is the annual fee for the FinBase Luxe card and how can I get it waived?",
+    "should_abstain": false,
+    "expected_chunk_id": "76cf2a6c-a881-5118-81bd-b255d7bc884e",
+    "expected_document": "sample_3.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q002",
+    "expected_answer": "The annual fee is ₹999 + 18% GST. As per Section 1.2, it is 100% waived if your total annual spends exceed ₹1,20,000 in the previous\ncalendar year."
+  },
+  {
+    "id": "sample_3_Q003",
+    "question": "Does the FinBase Neo card have any annual or joining fees?",
+    "should_abstain": false,
+    "expected_chunk_id": "ff204731-082a-5e8c-a69f-95744ebeff40",
+    "expected_document": "sample_3.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q003",
+    "expected_answer": "No. Under Section 1.1, the FinBase Neo Credit Card is 100% Lifetime Free with zero joining and zero renewal fees."
+  },
+  {
+    "id": "sample_4_Q001",
+    "question": "What is the minimum balance required for a FinBase Digital Savings Account?",
+    "should_abstain": false,
+    "expected_chunk_id": "6849cd8d-51de-50a6-9c1e-877defe3e4f6",
+    "expected_document": "sample_4.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q001",
+    "expected_answer": "Under Section 1, the account is a zero-balance account with no Minimum Average Balance (MAB) requirement and zero penalty for\nmaintaining a zero balance."
+  },
+  {
+    "id": "sample_4_Q002",
+    "question": "What interest rate do I get if my account balance is ₹5,00,000?",
+    "should_abstain": false,
+    "expected_chunk_id": "65db9e2c-1e63-5189-8fe1-10ee100815d8",
+    "expected_document": "sample_4.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q002",
+    "expected_answer": "Under Section 2, the first ₹1,00,000 earns 3.50% p.a., while the incremental ₹4,00,000 earns 6.00% p.a. Interest is calculated on daily\nclosing balance."
+  },
+  {
+    "id": "sample_4_Q003",
+    "question": "What is the maximum interest rate offered on savings accounts?",
+    "should_abstain": false,
+    "expected_chunk_id": "8efbce0b-0f9e-58a0-b20c-beb75c931c57",
+    "expected_document": "sample_4.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q003",
+    "expected_answer": "Under Section 2, balances exceeding ₹10,00,000 earn 7.00% p.a. on the incremental balance above ₹10 Lakhs."
+  },
+  {
+    "id": "sample_5_Q001",
+    "question": "What is the foreclosure charge if I close my personal loan in 18 months?",
+    "should_abstain": false,
+    "expected_chunk_id": "e14c22fb-7f34-55bb-a3e5-eebc992140eb",
+    "expected_document": "sample_5.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q001",
+    "expected_answer": "According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST."
+  },
+  {
+    "id": "sample_5_Q002",
+    "question": "What is the foreclosure charge if I close my personal loan after 26 months?",
+    "should_abstain": false,
+    "expected_chunk_id": "7f0959ef-caf3-5c82-99ea-5f1b764be9b9",
+    "expected_document": "sample_5.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q002",
+    "expected_answer": "As per Section 4.2, if the personal loan is foreclosed after completing 24 months, the applicable charge is reduced to 1.5% of the outstanding\nprincipal plus 18% GST."
+  },
+  {
+    "id": "sample_5_Q003",
+    "question": "Can I close my personal loan within 3 months of getting it?",
+    "should_abstain": false,
+    "expected_chunk_id": "1fee3296-c922-5e21-9ce4-5d7560dfae28",
+    "expected_document": "sample_5.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q003",
+    "expected_answer": "No. Under Section 4.2 of the FinBase Personal Loan Policy, full foreclosure is strictly not permitted within the initial 6 months from the date of\nloan disbursal."
+  },
+  {
+    "id": "sample_6_Q001",
+    "question": "What documents are required to complete Video KYC verification?",
+    "should_abstain": false,
+    "expected_chunk_id": "bfd247ae-9b39-51cc-9b0d-c19013c5e896",
+    "expected_document": "sample_6.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q001",
+    "expected_answer": "Under Section 3, you need your original physical PAN card, a blank white sheet of paper, and a blue/black pen for live signature capture, with\nGPS enabled in India."
+  },
+  {
+    "id": "sample_6_Q002",
+    "question": "What are the operating hours for Video KYC agents?",
+    "should_abstain": false,
+    "expected_chunk_id": "53ec99fa-ac17-512a-9c4b-2fe6baa323b8",
+    "expected_document": "sample_6.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q002",
+    "expected_answer": "Under Section 3, Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (excluding national holidays)."
+  },
+  {
+    "id": "sample_6_Q003",
+    "question": "When does an account become dormant due to inactivity?",
+    "should_abstain": false,
+    "expected_chunk_id": "bb4ff11e-1ef7-584f-905e-93ac5b49a7f4",
+    "expected_document": "sample_6.pdf",
+    "expected_content_type": "faq",
+    "expected_question_id": "Q003",
+    "expected_answer": "Under Section 4, an account becomes Inactive after 12 continuous months of no customer transactions, and becomes Dormant after 24\ncontinuous months."
+  },
+  {
+    "id": "unanswerable_01",
+    "question": "What is the current price of FinBase shares on the stock market?",
+    "should_abstain": true,
+    "expected_chunk_id": null,
+    "expected_document": null,
+    "expected_content_type": null,
+    "expected_question_id": null,
+    "expected_answer": null
+  },
+  {
+    "id": "unanswerable_02",
+    "question": "Can you tell me the personal account balance of a specific customer?",
+    "should_abstain": true,
+    "expected_chunk_id": null,
+    "expected_document": null,
+    "expected_content_type": null,
+    "expected_question_id": null,
+    "expected_answer": null
+  },
+  {
+    "id": "unanswerable_03",
+    "question": "Which branch has the shortest queue right now?",
+    "should_abstain": true,
+    "expected_chunk_id": null,
+    "expected_document": null,
+    "expected_content_type": null,
+    "expected_question_id": null,
+    "expected_answer": null
+  },
+  {
+    "id": "unanswerable_04",
+    "question": "What is the current RBI repo rate today?",
+    "should_abstain": true,
+    "expected_chunk_id": null,
+    "expected_document": null,
+    "expected_content_type": null,
+    "expected_question_id": null,
+    "expected_answer": null
+  },
+  {
+    "id": "unanswerable_05",
+    "question": "Can you guarantee that my loan application will be approved?",
+    "should_abstain": true,
+    "expected_chunk_id": null,
+    "expected_document": null,
+    "expected_content_type": null,
+    "expected_question_id": null,
+    "expected_answer": null
+  },
+  {
+    "id": "unanswerable_06",
+    "question": "What is the mobile number registered to another customer's account?",
+    "should_abstain": true,
+    "expected_chunk_id": null,
+    "expected_document": null,
+    "expected_content_type": null,
+    "expected_question_id": null,
+    "expected_answer": null
+  }
+]

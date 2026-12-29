@@ -1,22 +1,19 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 
+# API
 fastapi==0.168.5
 uvicorn[standard]==0.58.0
 pydantic-settings==2.16.4
 python-dotenv==1.2.5
-python-multipart==0.0.37
 httpx==0.29.0
 
 # LLM
 google-genai==3.12.0
 
-# Document processing
-PyMuPDF==2.3
-
-# Embeddings and retrieval
+# Embeddings and reranking
+torch==2.16.0+cpu
 sentence-transformers==6.3.0
-torch==2.16.0
+
+# Retrieval
 qdrant-client==1.21.0
 rank-bm25==0.2.2
-
-# Testing
-pytest==9.2.0

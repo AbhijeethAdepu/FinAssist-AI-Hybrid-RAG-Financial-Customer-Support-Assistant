@@ -2,28 +2,27 @@
 import re
 
 
-# Supports both [S1] and combined citations such as [S1, S2].
+ABSTENTION_MESSAGE = (
+    "I couldn't find sufficient information in the available "
+    "FinBase documents to answer that question."
+)
+
+
 CITATION_PATTERN = re.compile(
     r"\[(S\d+(?:\s*,\s*S\d+)*)\]"
 )
 
-ABSTENTION_PHRASES = [
-    "i couldn't find sufficient information",
-    "i could not find sufficient information",
-    "not available in the provided documents",
-    "not found in the available documents",
-]
+
+def normalize_answer(answer: str) -> str:
+    """Normalize whitespace and apostrophes."""
+
+    return " ".join(
+        answer.replace("’", "'").split()
+    ).casefold()
 
 
 def extract_citations(answer: str) -> set[str]:
-    """
-    Extract citation IDs from a generated answer.
-
-    Supports:
-        [S1]
-        [S1, S2]
-        [S1, S2, S3]
-    """
+    """Extract individual and grouped citation IDs."""
 
     cited_ids = set()
 
@@ -38,15 +37,9 @@ def extract_citations(answer: str) -> set[str]:
 
 def validate_citations(answer: str, sources: list[dict]) -> dict:
     """
-    Validate generated citations against retrieved source references.
+    Validate citation references and pure abstention.
 
-    Checks:
-    1. All cited IDs exist in retrieved sources.
-    2. Non-abstention answers contain at least one citation.
-    3. Abstention responses are allowed without citations.
-
-    Note:
-    This validates citation references, not factual entailment.
+    This validates citation structure, not factual entailment.
     """
 
     if not answer or not answer.strip():
@@ -68,9 +61,9 @@ def validate_citations(answer: str, sources: list[dict]) -> dict:
 
     invalid_ids = cited_ids - valid_ids
 
-    is_abstention = any(
-        phrase in answer.lower()
-        for phrase in ABSTENTION_PHRASES
+    is_abstention = (
+        normalize_answer(answer)
+        == normalize_answer(ABSTENTION_MESSAGE)
     )
 
     missing_citation = (

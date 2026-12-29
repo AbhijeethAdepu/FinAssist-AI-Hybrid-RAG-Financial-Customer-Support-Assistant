@@ -1,6 +1,17 @@
 
 from pydantic import BaseModel, Field
 
+class ConversationMessage(BaseModel):
+    role: str = Field(
+        ...,
+        pattern="^(user|assistant)$",
+    )
+    content: str = Field(
+        ...,
+        min_length=1,
+        max_length=2000,
+    )
+
 
 class ChatRequest(BaseModel):
     question: str = Field(
@@ -8,6 +19,11 @@ class ChatRequest(BaseModel):
         min_length=3,
         max_length=1000,
         description="Customer question",
+    )
+    conversation_history: list[ConversationMessage] = Field(
+        default_factory=list,
+        max_length=6,
+        description="Recent conversation turns",
     )
 
 

@@ -1,4 +1,4 @@
-
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -43,14 +43,21 @@ def load_chunks() -> list[dict]:
     return chunks
 
 
-def create_collection(client: QdrantClient) -> None:
-    """Create the Qdrant collection with the configured vector size."""
+def create_collection(
+    client: QdrantClient,
+    recreate: bool = False,
+) -> None:
+    """Create a collection or safely reuse an existing one."""
 
     collection_name = settings.qdrant_collection
 
     if client.collection_exists(collection_name):
-        print(f"Deleting existing collection: {collection_name}")
-        client.delete_collection(collection_name)
+        if recreate:
+            print(f"Recreating collection: {collection_name}")
+            client.delete_collection(collection_name)
+        else:
+            print(f"Using existing collection: {collection_name}")
+            return
 
     client.create_collection(
         collection_name=collection_name,
@@ -62,18 +69,59 @@ def create_collection(client: QdrantClient) -> None:
 
     print(f"Created collection: {collection_name}")
 
+def get_existing_point_ids(
+    client: QdrantClient,
+    chunks: list[dict],
+) -> set:
+    """Find which dataset chunks are already stored in Qdrant."""
+
+    existing_ids = set()
+    collection_name = settings.qdrant_collection
+
+    ids = [chunk["chunk_id"] for chunk in chunks]
+
+    for start in range(0, len(ids), 256):
+        batch_ids = ids[start:start + 256]
+
+        records = client.retrieve(
+            collection_name=collection_name,
+            ids=batch_ids,
+            with_payload=False,
+            with_vectors=False,
+        )
+
+        existing_ids.update(record.id for record in records)
+
+    return existing_ids
+
 
 def index_chunks(
     client: QdrantClient,
     chunks: list[dict],
 ) -> None:
-    """Generate embeddings and upload chunks to Qdrant in batches."""
+    """Embed and upload only chunks missing from Qdrant."""
 
     collection_name = settings.qdrant_collection
-    total = len(chunks)
 
-    for start in range(0, total, EMBEDDING_BATCH_SIZE):
-        batch = chunks[start:start + EMBEDDING_BATCH_SIZE]
+    existing_ids = get_existing_point_ids(client, chunks)
+
+    pending_chunks = [
+        chunk for chunk in chunks
+        if chunk["chunk_id"] not in existing_ids
+    ]
+
+    total = len(chunks)
+    missing = len(pending_chunks)
+
+    print(f"\nAlready indexed: {len(existing_ids)}/{total}")
+    print(f"Remaining chunks: {missing}")
+
+    if not pending_chunks:
+        print("All chunks are already indexed.")
+        return
+
+    for start in range(0, missing, EMBEDDING_BATCH_SIZE):
+        batch = pending_chunks[start:start + EMBEDDING_BATCH_SIZE]
 
         texts = [chunk["text"] for chunk in batch]
 
@@ -113,14 +161,29 @@ def index_chunks(
                 wait=True,
             )
 
-        completed = min(start + len(batch), total)
-        print(f"Indexed {completed}/{total} chunks")
+        completed = min(start + len(batch), missing)
+        print(
+            f"Uploaded {completed}/{missing} missing chunks "
+            f"({len(existing_ids) + completed}/{total} total)"
+        )
 
     print("\nIndexing completed.")
 
 
 def main() -> None:
     """Run the complete Qdrant indexing pipeline."""
+
+    parser = argparse.ArgumentParser(
+        description="Index FinAssist AI documents into Qdrant."
+    )
+
+    parser.add_argument(
+        "--recreate",
+        action="store_true",
+        help="Delete and recreate the existing collection.",
+    )
+
+    args = parser.parse_args()
 
     chunks = load_chunks()
 
@@ -130,13 +193,17 @@ def main() -> None:
 
     if settings.qdrant_url:
         print(f"Qdrant server: {settings.qdrant_url}")
+        print("Qdrant mode: remote")
     else:
         print("Qdrant mode: local persistent storage")
 
     client = get_qdrant_client()
 
     try:
-        create_collection(client)
+        create_collection(
+            client,
+            recreate=args.recreate,
+        )
 
         index_chunks(client, chunks)
 

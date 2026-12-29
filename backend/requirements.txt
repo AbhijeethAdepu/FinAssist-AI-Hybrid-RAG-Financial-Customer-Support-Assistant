@@ -1,4 +1,3 @@
---extra-index-url https://download.pytorch.org/whl/cpu
 
 # API
 fastapi==0.168.5
@@ -10,10 +9,13 @@ httpx==0.29.0
 # LLM
 google-genai==3.12.0
 
-# Embeddings and reranking
-torch==2.16.0+cpu
-sentence-transformers==6.3.0
+# Lightweight inference
+onnxruntime==1.32.0
+tokenizers==0.23.3
+numpy==2.4.6
+huggingface-hub==2.8.0
 
 # Retrieval
 qdrant-client==1.21.0
 rank-bm25==0.2.2
+

@@ -1,0 +1,13 @@
+
+-r requirements.txt
+
+# PDF ingestion
+PyMuPDF==2.3
+
+# Testing
+pytest==9.2.0
+
+# Original inference engine for parity benchmarks
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+sentence-transformers==6.3.0

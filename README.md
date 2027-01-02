@@ -1,5 +1,19 @@
 # FinAssist AI — Hybrid RAG Financial Customer Support Assistant
 
+## Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-FinAssist_AI-16a34a?style=for-the-badge&logo=vercel)](https://finassist-chat.vercel.app/)
+
+| Resource | Link |
+|---|---|
+| Live Application | [Launch FinAssist AI](https://finassist-chat.vercel.app/) |
+| Backend API | [FastAPI Backend](https://finassist-ai-mach-ac6e.vercel.app/) |
+| API Documentation | [Swagger UI](https://finassist-ai-mach-ac6e.vercel.app/docs) |
+
+The application is deployed independently in the cloud using Vercel, Qdrant Cloud, and Gemini API. No local installation is required to access the live demo.
+
+> Note: The application uses free-tier cloud services. Initial requests may experience cold-start latency, and usage is subject to service quotas.
+
 FinAssist AI is an AI-powered financial customer support assistant built using a **Hybrid Retrieval-Augmented Generation (RAG)** architecture. It answers customer questions using a curated financial knowledge base and provides source citations so users can trace answers back to the original documents.
 
 The system combines dense semantic retrieval, BM25 keyword retrieval, Reciprocal Rank Fusion (RRF), and Gemini-powered answer generation.

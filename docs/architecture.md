@@ -62,6 +62,8 @@ The architecture separates document ingestion from online question answering.
                 Frontend
 ```
 
+![FinAssist AI System Architecture](assets/finassist-architecture.svg)
+
 ## 3. Technology Stack
 
 | Layer | Technology |

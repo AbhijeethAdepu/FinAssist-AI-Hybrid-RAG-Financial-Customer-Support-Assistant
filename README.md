@@ -33,82 +33,13 @@ The system combines dense semantic retrieval, BM25 keyword retrieval, Reciprocal
 
 ## Architecture
 
-```text
-                  CUSTOMER
-                     |
-                     v
-             React Frontend
-                     |
-                     v
-              FastAPI Backend
-                     |
-                     v
-              Customer Query
-                     |
-                     v
-             Hybrid Retrieval
-                /       \
-               /         \
-        Dense Search    BM25 Search
-         (Qdrant)       (Keyword)
-               \         /
-                \       /
-                     |
-                     v
-           Reciprocal Rank Fusion
-                     |
-                     v
-              Context Builder
-                     |
-                     v
-              Gemini LLM
-                     |
-                     v
-          Grounding / Citation
-               Validation
-                     |
-                     v
-           Answer + Sources
-                     |
-                     v
-              React Frontend
-```
+ ## System Architecture
 
-### Offline ingestion pipeline
-
-```text
-PDF Knowledge Base
-        |
-        v
-Document Extraction
-        |
-        v
-Text Cleaning and Normalization
-        |
-        v
-Section-Aware Chunking
-        |
-        +-------------------+
-        |         |         |
-      Policy     FAQ      Tables
-        |         |         |
-        +-------------------+
-                  |
-                  v
-          Metadata Enrichment
-                  |
-                  v
-           Embedding Preparation
-                  |
-                  v
-       BGE-Small Embedding Model
-                  |
-                  v
-           Qdrant Vector Store
-                  |
-                  v
-          BM25 Dataset Preparation
-```
+<p align="center">
+  <img src="docs/assets/finassist-architecture.svg"
+       alt="FinAssist AI System Architecture"
+       width="760">
+</p>
 
 The ingestion and query pipelines are separated so that documents can be processed and indexed independently of customer queries.
 
